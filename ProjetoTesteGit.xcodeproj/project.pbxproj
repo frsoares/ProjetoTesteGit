@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		DB3928582FE58F9300D62A7B /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = DB3928572FE58F9300D62A7B /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		DB39282B2FE5368300D62A7B /* ProjetoTesteGit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProjetoTesteGit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB3928572FE58F9300D62A7B /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +37,7 @@
 		DB3928222FE5368200D62A7B = {
 			isa = PBXGroup;
 			children = (
+				DB3928572FE58F9300D62A7B /* README.md */,
 				DB39282D2FE5368300D62A7B /* ProjetoTesteGit */,
 				DB39282C2FE5368300D62A7B /* Products */,
 			);
@@ -109,6 +115,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DB3928582FE58F9300D62A7B /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
