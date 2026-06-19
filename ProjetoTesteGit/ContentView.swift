@@ -1,7 +1,7 @@
 //
 //  ContentView.swift
 //  ProjetoTesteGit
-//
+//  asdf
 //  Created by Francisco Miranda Soares on 19/06/26.
 //
 
@@ -13,7 +13,7 @@ struct ContentView: View {
             Image(systemName: "globe")
                 .imageScale(.large)
                 .foregroundStyle(.tint)
-            Text("Hello, world!")
+            Text("Hello, world!?")
         }
         .padding()
     }
